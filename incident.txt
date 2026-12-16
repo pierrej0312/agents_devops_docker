@@ -1,0 +1,35 @@
+== access.log vm-boutique-02, 12/12, 13:40-14:30 : réponses par code de statut
+   1670 200
+     97 304
+     11 404
+    228 502
+== réponses 502 par minute
+      3 13:45
+     16 14:02
+     11 14:03
+     13 14:04
+     10 14:05
+     11 14:06
+     15 14:07
+     11 14:08
+     14 14:09
+     10 14:10
+      8 14:11
+     14 14:12
+     11 14:13
+     15 14:14
+      9 14:15
+     12 14:16
+     12 14:17
+     16 14:18
+     17 14:19
+== error.log : 3 premières lignes
+2026/12/12 13:45:17 [error] 2211#2211: *47619 connect() failed (111: Connection refused) while connecting to upstream, client: 198.51.100.100, server: boutique.cyclowallonie.example, request: "POST /p
+2026/12/12 13:45:17 [error] 2211#2211: *47621 connect() failed (111: Connection refused) while connecting to upstream, client: 198.51.100.152, server: boutique.cyclowallonie.example, request: "GET /pa
+2026/12/12 13:45:19 [error] 2211#2211: *47624 connect() failed (111: Connection refused) while connecting to upstream, client: 198.51.100.149, server: boutique.cyclowallonie.example, request: "GET /ap
+== error.log : nombre de lignes par message
+    228 connect() failed (111: Connection refused)
+== journal des changements du samedi
+13:45 cw-stock redémarré pour préparer le déploiement
+14:01 déploiement de cw-stock 2.7 sur vm-boutique-02
+14:20 cw-stock redémarré à la main

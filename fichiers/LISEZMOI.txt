@@ -1,0 +1,2 @@
+Ce dossier est le seul que n8n peut lire (monté en lecture seule dans /home/node/.n8n-files).
+Vous y créez incident.txt à l'étape 3 du cahier, avec grep et awk.
